@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-11-27T23:33:42.609686+00:00",
+  "scraped_at": "2026-11-28T12:37:24.593817+00:00",
   "query": "remux-multi-query",
-  "total_tweets": 1253,
-  "total_with_file_links": 1203,
+  "total_tweets": 1256,
+  "total_with_file_links": 1206,
   "hits": [
     {
       "tweet_url": "https://x.com/agnialdearian/status/2117280427648110625",
@@ -14727,6 +14727,43 @@
       ],
       "other_links": [],
       "raw_tco": {}
+    },
+    {
+      "tweet_url": "https://x.com/schoppheineken/status/2126573425686618491",
+      "author": "https://x.com/schoppheineken",
+      "timestamp": "2026-11-28T07:06:29.000Z",
+      "text": "Hollywood or Bust (1956)\nDirector: Frank Tashlin\n1080p BLURAY REMUX AVC AC-3 2.0 (13.5GB)\nSubs: 🇺🇸/🇧🇷\n\nhttps://\ntransfer.it/t/8zSX6pJgiJoa\nCourtesy of the one and only \n@rippersarchive",
+      "file_links": [
+        "https://transfer.it/t/8zSX6pJgiJoa"
+      ],
+      "other_links": [],
+      "raw_tco": {
+        "https://t.co/cm8QEQ9nKn": "https://transfer.it/t/8zSX6pJgiJoa"
+      }
+    },
+    {
+      "tweet_url": "https://x.com/amunraaaaaa/status/2126618940763984026",
+      "author": "https://x.com/amunraaaaaa",
+      "timestamp": "2026-11-28T10:07:20.000Z",
+      "text": "The Mortal Storm (1940)\n1080p - Sub Eng\nSmaller size (4gb)\nRemux (25gb)\n\nDir. Frank Borzage\nhttps://\ntransfer.it/t/sRs8BZtW2JAQ",
+      "file_links": [
+        "https://transfer.it/t/sRs8BZtW2JAQ"
+      ],
+      "other_links": [],
+      "raw_tco": {}
+    },
+    {
+      "tweet_url": "https://x.com/vilibazmiooo/status/2126647679518155039",
+      "author": "https://x.com/vilibazmiooo",
+      "timestamp": "2026-11-28T12:01:32.000Z",
+      "text": "The Love Eterne (1963)\ndir. Li Han-Hsiang\n\nhttps://\ntransfer.it/t/bKDVvQ9z0BAZ\n1080p BluRay REMUX eng subs (19GB)",
+      "file_links": [
+        "https://transfer.it/t/bKDVvQ9z0BAZ"
+      ],
+      "other_links": [],
+      "raw_tco": {
+        "https://t.co/rrrsw47fU8": "https://transfer.it/t/bKDVvQ9z0BAZ"
+      }
     }
   ],
   "no_file_links": [
