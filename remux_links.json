@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-11-28T12:37:24.593817+00:00",
+  "scraped_at": "2026-11-28T23:33:20.196079+00:00",
   "query": "remux-multi-query",
-  "total_tweets": 1256,
-  "total_with_file_links": 1206,
+  "total_tweets": 1260,
+  "total_with_file_links": 1210,
   "hits": [
     {
       "tweet_url": "https://x.com/agnialdearian/status/2117280427648110625",
@@ -14764,6 +14764,52 @@
       "raw_tco": {
         "https://t.co/rrrsw47fU8": "https://transfer.it/t/bKDVvQ9z0BAZ"
       }
+    },
+    {
+      "tweet_url": "https://x.com/schoppheineken/status/2126743973779612125",
+      "author": "https://x.com/schoppheineken",
+      "timestamp": "2026-11-28T18:24:10.000Z",
+      "text": "Christopher Columbus, The Enigma (2007)\nDirector: Manoel de Oliveira\n1080p BLURAY REMUX AVC FLAC 2.0 (18.1GB)\nSub: 🇺🇸\n\nhttps://\ntransfer.it/t/CHH971wzlQgB",
+      "file_links": [
+        "https://transfer.it/t/CHH971wzlQgB"
+      ],
+      "other_links": [],
+      "raw_tco": {
+        "https://t.co/xi437Pkion": "https://transfer.it/t/CHH971wzlQgB"
+      }
+    },
+    {
+      "tweet_url": "https://x.com/penpen_archives/status/2126820094525551096",
+      "author": "https://x.com/penpen_archives",
+      "timestamp": "2026-11-28T23:26:39.000Z",
+      "text": "1080p, BLURAY REMUX, 19 GB\n\nGirls of the Night, Kinuyo Tanaka, 1961\n女ばかりの夜\nhttps://\ntransfer.it/t/Y8Aas3YV2BRR",
+      "file_links": [
+        "https://transfer.it/t/Y8Aas3YV2BRR"
+      ],
+      "other_links": [],
+      "raw_tco": {}
+    },
+    {
+      "tweet_url": "https://x.com/penpen_archives/status/2126704557711610179",
+      "author": "https://x.com/penpen_archives",
+      "timestamp": "2026-11-28T15:47:33.000Z",
+      "text": "1080p, BLURAY REMUX, 21.51 GB\n\nEmpire of Passion, Nagisa Oshima, 1978\n愛の亡霊\nhttps://\ntransfer.it/t/EdHEjOghUCTY",
+      "file_links": [
+        "https://transfer.it/t/EdHEjOghUCTY"
+      ],
+      "other_links": [],
+      "raw_tco": {}
+    },
+    {
+      "tweet_url": "https://x.com/penpen_archives/status/2126704467651224023",
+      "author": "https://x.com/penpen_archives",
+      "timestamp": "2026-11-28T15:47:12.000Z",
+      "text": "1080p, BLURAY REMUX, 26.3 GB\n\nDevi, Satyajit Ray, 1960\nদেব\nhttps://\ntransfer.it/t/Y1WNvOolkK5C",
+      "file_links": [
+        "https://transfer.it/t/Y1WNvOolkK5C"
+      ],
+      "other_links": [],
+      "raw_tco": {}
     }
   ],
   "no_file_links": [
