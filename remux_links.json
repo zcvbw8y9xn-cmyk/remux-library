@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-11-28T23:33:20.196079+00:00",
+  "scraped_at": "2026-11-29T12:02:25.961657+00:00",
   "query": "remux-multi-query",
-  "total_tweets": 1260,
-  "total_with_file_links": 1210,
+  "total_tweets": 1264,
+  "total_with_file_links": 1213,
   "hits": [
     {
       "tweet_url": "https://x.com/agnialdearian/status/2117280427648110625",
@@ -14810,6 +14810,41 @@
       ],
       "other_links": [],
       "raw_tco": {}
+    },
+    {
+      "tweet_url": "https://x.com/vilibazmiooo/status/2126981150539157998",
+      "author": "https://x.com/vilibazmiooo",
+      "timestamp": "2026-11-29T10:06:38.000Z",
+      "text": "Nomad (1982)\ndir. Patrick Tam Kar-Ming\n\nhttps://\ntransfer.it/t/afBpKMtWiQCI\n1080p BluRay REMUX eng subs (24GB)",
+      "file_links": [
+        "https://transfer.it/t/afBpKMtWiQCI"
+      ],
+      "other_links": [],
+      "raw_tco": {
+        "https://t.co/rO8rSo2xnl": "https://transfer.it/t/afBpKMtWiQCI"
+      }
+    },
+    {
+      "tweet_url": "https://x.com/amunraaaaaa/status/2126987941973254160",
+      "author": "https://x.com/amunraaaaaa",
+      "timestamp": "2026-11-29T10:33:37.000Z",
+      "text": "You Can’t Take It with You (1938)\n1080p - Sub Eng\nSmaller size (5gb)\nRemux (27gb)\n\nDir. Frank Capra\nhttps://\ntransfer.it/t/YTIJNNczUJSI",
+      "file_links": [
+        "https://transfer.it/t/YTIJNNczUJSI"
+      ],
+      "other_links": [],
+      "raw_tco": {}
+    },
+    {
+      "tweet_url": "https://x.com/bristalbastles/status/2126826114995699779",
+      "author": "https://x.com/bristalbastles",
+      "timestamp": "2026-11-28T23:50:34.000Z",
+      "text": "Barry Lyndon (1975) 4K REMUX\n\n84.85GB\n\nAudio: ENG\nSubs: ENG, BUL, CHI, CRO, CZE, DAN, DUT, EST, FIN, FRE, GER, GRE, HEB, HUN, IND, ITA, JAP, LAT, LIT, MAY, NOR, POL, POR, RUS, SLO, ESP, SWE, THA, TUR, UKR\nhttps://\ntransfer.it/t/txUw57dhDL7a",
+      "file_links": [
+        "https://transfer.it/t/txUw57dhDL7a"
+      ],
+      "other_links": [],
+      "raw_tco": {}
     }
   ],
   "no_file_links": [
@@ -15461,6 +15496,19 @@
       ],
       "raw_tco": {
         "https://t.co/5NolnDujCI": "https://t.me/+_Fkie6jUcQc3Yzk5"
+      }
+    },
+    {
+      "tweet_url": "https://x.com/jerrylee_maker/status/2126944353310367785",
+      "author": "https://x.com/jerrylee_maker",
+      "timestamp": "2026-11-29T07:40:25.000Z",
+      "text": "\"The captions are embedded\" can mean two very different files.\n\nBefore you blur or inpaint anything: turn off the player's CC menu, look for a sidecar .srt, then run ffprobe. If it's a track, just extract or remux it.",
+      "file_links": [],
+      "other_links": [
+        "https://jerryleemaker.hashnode.dev/how-to-tell-hardcoded-subtitles-from-soft-captions-with-ffprobe"
+      ],
+      "raw_tco": {
+        "https://t.co/p11Cme24jM": "https://jerryleemaker.hashnode.dev/how-to-tell-hardcoded-subtitles-from-soft-captions-with-ffprobe"
       }
     }
   ]
