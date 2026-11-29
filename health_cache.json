@@ -6081,5 +6081,40 @@
     "title": null,
     "year": null,
     "sound": ""
+  },
+  "https://transfer.it/t/vHb2PhwFmYAB": {
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-11-29T23:33:51.637679+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
+  },
+  "https://transfer.it/t/a3bfxqZRkD5Z": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-11-29T23:33:56.983120+00:00",
+    "title": "The Stairway to the Distant Past",
+    "year": "1995",
+    "sound": "FLAC 2.0"
+  },
+  "https://transfer.it/t/ztRoEc9gDZbC": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-11-29T23:34:02.150449+00:00",
+    "title": "The Eight Hundred",
+    "year": "2020",
+    "sound": "TrueHD 5.1"
+  },
+  "https://transfer.it/t/fSTJS0QFmJCR": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-11-29T23:34:07.273271+00:00",
+    "title": "Lady Snowblood",
+    "year": "1973",
+    "sound": ""
+  },
+  "https://transfer.it/t/kvbZbnohgLQQ": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-11-29T23:34:12.496714+00:00",
+    "title": "Nail Gun Massacre",
+    "year": "1985",
+    "sound": ""
   }
 }
