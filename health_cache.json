@@ -6130,5 +6130,54 @@
     "title": null,
     "year": null,
     "sound": ""
+  },
+  "https://transfer.it/t/oAVr8ydlCLJL": {
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-11-30T23:33:56.772939+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
+  },
+  "https://transfer.it/t/3bOwithjBKYT": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-11-30T23:34:01.991660+00:00",
+    "title": "Song is Born, A",
+    "year": "1948",
+    "sound": ""
+  },
+  "https://transfer.it/t/rV4gRAk2mZST": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-11-30T23:34:06.993554+00:00",
+    "title": "Arsenic and Old Lace",
+    "year": "1944",
+    "sound": "FLAC 1.0"
+  },
+  "https://transfer.it/t/e4BVtccWGRpI": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-11-30T23:34:12.046336+00:00",
+    "title": "Sex Beyond the Grave",
+    "year": "1984",
+    "sound": ""
+  },
+  "https://transfer.it/t/sYaYYVcW1D7Q": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-11-30T23:34:17.179718+00:00",
+    "title": "Mo jie",
+    "year": "1982",
+    "sound": ""
+  },
+  "https://transfer.it/t/IXcSVdlxhSzC": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-11-30T23:34:22.178463+00:00",
+    "title": "Haunted Tales",
+    "year": "1980",
+    "sound": "FLAC 2.0"
+  },
+  "https://transfer.it/t/hptI7RM1kZ5b": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-11-30T23:34:27.263093+00:00",
+    "title": "The Sacrifice",
+    "year": "1986",
+    "sound": "FLAC 1.0"
   }
 }
