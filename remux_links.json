@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-11-29T23:33:46.077976+00:00",
+  "scraped_at": "2026-11-30T14:51:30.514923+00:00",
   "query": "remux-multi-query",
-  "total_tweets": 1271,
-  "total_with_file_links": 1218,
+  "total_tweets": 1273,
+  "total_with_file_links": 1220,
   "hits": [
     {
       "tweet_url": "https://x.com/agnialdearian/status/2117280427648110625",
@@ -14904,6 +14904,34 @@
       ],
       "other_links": [],
       "raw_tco": {}
+    },
+    {
+      "tweet_url": "https://x.com/bristalbastles/status/2127193126297276780",
+      "author": "https://x.com/bristalbastles",
+      "timestamp": "2026-11-30T00:08:57.000Z",
+      "text": "The Last of The Mohicans (1992) Director’s Definitive Cut\n1080P REMUX\n\n27.18GB\nAudio: ENG\nSubs: JAP, ENG, FRE, DUT, CHI, KOR, POR, CZE, HUN, POL, RUM, THA, TUR\n\nhttps://\ntransfer.it/t/Nen9U3kjQCRQ\nsharing most of Michael Mann’s films in 4K/1080P REMUX",
+      "file_links": [
+        "https://transfer.it/t/Nen9U3kjQCRQ"
+      ],
+      "other_links": [],
+      "raw_tco": {
+        "https://t.co/muwAe3YDLx": "https://transfer.it/t/Nen9U3kjQCRQ"
+      }
+    },
+    {
+      "tweet_url": "https://x.com/vilibazmiooo/status/2127384239188435381",
+      "author": "https://x.com/vilibazmiooo",
+      "timestamp": "2026-11-30T12:48:22.000Z",
+      "text": "The Long Day Closes (1992)\ndir. Terrence Davis\n\nhttps://\ntransfer.it/t/qTZySNlQQKwD\n1080p BluRay REMUX eng subs (22GB)",
+      "file_links": [
+        "https://transfer.it/t/qTZySNlQQKwD"
+      ],
+      "other_links": [
+        "https://t.co/lq59GbiUNn"
+      ],
+      "raw_tco": {
+        "https://t.co/lq59GbiUNn": "https://t.co/lq59GbiUNn"
+      }
     }
   ],
   "no_file_links": [
