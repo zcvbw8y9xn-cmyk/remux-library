@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-12-01T11:34:24.984107+00:00",
+  "scraped_at": "2026-12-01T23:34:08.405064+00:00",
   "query": "remux-multi-query",
-  "total_tweets": 1287,
-  "total_with_file_links": 1231,
+  "total_tweets": 1291,
+  "total_with_file_links": 1233,
   "hits": [
     {
       "tweet_url": "https://x.com/agnialdearian/status/2117280427648110625",
@@ -15061,6 +15061,30 @@
       "raw_tco": {
         "https://t.co/l0SeXbTbec": "https://gofile.io/d/NKta2jBt"
       }
+    },
+    {
+      "tweet_url": "https://x.com/bristalbastles/status/2127840556206145999",
+      "author": "https://x.com/bristalbastles",
+      "timestamp": "2026-12-01T19:01:36.000Z",
+      "text": "Collateral (2004) 4K REMUX\n\n54.01GB\nAudio: ENG\nSubs: ENG, ESP, CHI, DAN, DUT, FIN, FRE, GER, HIN, IND, ITA, JAP, KOR, MAY, NOR, POR, SWE, THA\n\nhttps://\ntransfer.it/t/5BM113lAGSpI\nsharing most of Michael Mann’s films in 4K/1080P REMUX",
+      "file_links": [
+        "https://transfer.it/t/5BM113lAGSpI"
+      ],
+      "other_links": [],
+      "raw_tco": {
+        "https://t.co/FVV71YITVY": "https://transfer.it/t/5BM113lAGSpI"
+      }
+    },
+    {
+      "tweet_url": "https://x.com/LogiLampadina/status/2127871864181854377",
+      "author": "https://x.com/LogiLampadina",
+      "timestamp": "2026-12-01T21:06:01.000Z",
+      "text": "The Women (1939, George Cukor)\nBd-remux, 21.99gb. English with English, French and Spanish subtitles.\nhttps://\ntransfer.it/t/MP16Ljwz3bLS",
+      "file_links": [
+        "https://transfer.it/t/MP16Ljwz3bLS"
+      ],
+      "other_links": [],
+      "raw_tco": {}
     }
   ],
   "no_file_links": [
@@ -15804,6 +15828,33 @@
         "https://link.amazon/B03pDe40U"
       ],
       "raw_tco": {}
+    },
+    {
+      "tweet_url": "https://x.com/EvolvedGoji24/status/2127836160869433855",
+      "author": "https://x.com/EvolvedGoji24",
+      "timestamp": "2026-12-01T18:44:08.000Z",
+      "text": "[Krycek7o2] Godzilla Minus One (2023) (4K HDR/DoVi) (JP UHD Remux) [Revised English Subtitles] :: Nyaa",
+      "file_links": [],
+      "other_links": [
+        "https://www.google.com/share.google?q=v4NnxOfxHvICL5Kug"
+      ],
+      "raw_tco": {
+        "https://t.co/CwU4xJh7EB": "https://www.google.com/share.google?q=v4NnxOfxHvICL5Kug"
+      }
+    },
+    {
+      "tweet_url": "https://x.com/tbagdrive/status/2127789262838071671",
+      "author": "https://x.com/tbagdrive",
+      "timestamp": "2026-12-01T15:37:47.000Z",
+      "text": "Dune  - Part 1 & 2\nBluRay (REMUX & Encodes)\n\n4K Dolby Vision, HDR10, SDR\nMulti Audios - ATMOS, DDP, AAC\n\nLink👇\n\nhttps://\nt.me/+jZYUjLzFmD44Z\nTk1\n…",
+      "file_links": [],
+      "other_links": [
+        "https://t.me/+jZYUjLzFmD44ZTk1",
+        "https://t.me/+jZYUjLzFmD44Z"
+      ],
+      "raw_tco": {
+        "https://t.co/Ebk7oQoovm": "https://t.me/+jZYUjLzFmD44ZTk1"
+      }
     }
   ]
 }
