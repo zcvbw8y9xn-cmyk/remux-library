@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-12-02T11:33:23.536059+00:00",
+  "scraped_at": "2026-12-02T23:42:46.550456+00:00",
   "query": "remux-multi-query",
-  "total_tweets": 1292,
-  "total_with_file_links": 1234,
+  "total_tweets": 1295,
+  "total_with_file_links": 1236,
   "hits": [
     {
       "tweet_url": "https://x.com/agnialdearian/status/2117280427648110625",
@@ -15096,6 +15096,32 @@
       ],
       "other_links": [],
       "raw_tco": {}
+    },
+    {
+      "tweet_url": "https://x.com/schoppheineken/status/2128100459999044037",
+      "author": "https://x.com/schoppheineken",
+      "timestamp": "2026-12-02T12:14:22.000Z",
+      "text": "Land of the Pharaohs (1955)\nDirector: Howard Hawks\n1080p BLURAY REMUX AVC DTS-HD MA 5.1 (28.3GB)\nSubs: 🇺🇸/🇧🇷\n\nhttps://\ntransfer.it/t/dsv374p0QAzY",
+      "file_links": [
+        "https://transfer.it/t/dsv374p0QAzY"
+      ],
+      "other_links": [],
+      "raw_tco": {
+        "https://t.co/RdUczyX8H1": "https://transfer.it/t/dsv374p0QAzY"
+      }
+    },
+    {
+      "tweet_url": "https://x.com/bristalbastles/status/2128273364544307661",
+      "author": "https://x.com/bristalbastles",
+      "timestamp": "2026-12-02T23:41:26.000Z",
+      "text": "Miami Vice (2006) Theatrical Cut 1080P REMUX\n\n31.55GB\nAudio: ENG\nSubs: ENG, ARA, BUL, CHI, CRO, CZE, DAN, DUT, FIN, FRE, GER, GRE, HEB, HUN, ICE, ITA, JAP, KOR, NOR, POL, POR, RUM, SLO, SPA, SWE, THA, TUR\n\nhttps://\ntransfer.it/t/iAW6Y7FiiZqI\nsharing most of Michael Mann’s films in 4K/1080P REMUX",
+      "file_links": [
+        "https://transfer.it/t/iAW6Y7FiiZqI"
+      ],
+      "other_links": [],
+      "raw_tco": {
+        "https://t.co/Ifxbd1w0eR": "https://transfer.it/t/iAW6Y7FiiZqI"
+      }
     }
   ],
   "no_file_links": [
@@ -15865,6 +15891,19 @@
       ],
       "raw_tco": {
         "https://t.co/Ebk7oQoovm": "https://t.me/+jZYUjLzFmD44ZTk1"
+      }
+    },
+    {
+      "tweet_url": "https://x.com/whencat007/status/2128198769472848031",
+      "author": "https://x.com/whencat007",
+      "timestamp": "2026-12-02T18:45:01.000Z",
+      "text": "hello sire, thank you very much for all your work. If you can find the 1080p remux of this film, kindly do share!",
+      "file_links": [],
+      "other_links": [
+        "https://letterboxd.com/film/the-mosquito-coast/"
+      ],
+      "raw_tco": {
+        "https://t.co/tP9HWqfxiG": "https://letterboxd.com/film/the-mosquito-coast/"
       }
     }
   ]

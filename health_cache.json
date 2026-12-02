@@ -26,15 +26,17 @@
   },
   "https://transfer.it/t/wIt8DAEUXbRC": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-10T23:32:22.729058+00:00",
+    "checked_at": "2026-12-02T23:43:06.526223+00:00",
     "title": "Manderlay",
-    "year": "2005"
+    "year": "2005",
+    "sound": "DTS-HD MA 5.1"
   },
   "https://transfer.it/t/w2zw6U0hUJiS": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-10T23:32:32.764827+00:00",
-    "title": "The Ascent",
-    "year": "1977"
+    "checked_at": "2026-12-02T23:43:14.777330+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/O2hP9vgTwDJa": {
     "status": "Alive \ud83d\udfe2",
@@ -519,9 +521,10 @@
   },
   "https://transfer.it/t/vbnNqUtTyLwQ": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-10T23:32:42.791514+00:00",
+    "checked_at": "2026-12-02T23:43:23.126566+00:00",
     "title": "Opera",
-    "year": "1987"
+    "year": "1987",
+    "sound": "FLAC 2.0"
   },
   "https://transfer.it/t/nHuyau4VVTwa": {
     "status": "Alive \ud83d\udfe2",
@@ -770,9 +773,10 @@
   },
   "https://transfer.it/t/uvEmLR13xbZR": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-10T23:33:02.721511+00:00",
+    "checked_at": "2026-12-02T23:43:41.283687+00:00",
     "title": "Casting Blossoms to the Sky",
-    "year": "2012"
+    "year": "2012",
+    "sound": "DTS-HD MA 5.1"
   },
   "https://transfer.it/t/GfRVLV8BlZJY": "Dead \ud83d\udd34",
   "https://transfer.it/t/wTTPDugRUJTK": {
@@ -882,9 +886,10 @@
   },
   "https://transfer.it/t/v6aPvthl2L5R": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-10T23:32:57.774386+00:00",
+    "checked_at": "2026-12-02T23:43:36.327724+00:00",
     "title": "The Big Trail",
-    "year": "1930"
+    "year": "1930",
+    "sound": ""
   },
   "https://transfer.it/t/mtGZ3w5TXTSC": {
     "status": "Alive \ud83d\udfe2",
@@ -1851,9 +1856,10 @@
   },
   "https://transfer.it/t/vKGLJdlxlBZD": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-10T23:32:47.840887+00:00",
+    "checked_at": "2026-12-02T23:43:28.031976+00:00",
     "title": "The Gleaners and I",
-    "year": "2000"
+    "year": "2000",
+    "sound": "FLAC 2.0"
   },
   "https://transfer.it/t/U8zOcroBlTgA": {
     "status": "Alive \ud83d\udfe2",
@@ -2298,10 +2304,11 @@
     "sound": ""
   },
   "https://transfer.it/t/vH4e2Rt1lRyA": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-10T23:32:52.848324+00:00",
-    "title": "Shadows of Forgotten Ancestors",
-    "year": "1965"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-02T23:43:31.356939+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/BTpENr5xDZ6Y": {
     "status": "Alive \ud83d\udfe2",
@@ -2342,10 +2349,11 @@
     "sound": ""
   },
   "https://transfer.it/t/wCJptEoBhDqD": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-10T23:32:27.778348+00:00",
-    "title": "The Guest",
-    "year": "2014"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-02T23:43:09.848793+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/pMafYstHARiL": {
     "status": "Alive \ud83d\udfe2",
@@ -2456,10 +2464,11 @@
     "sound": ""
   },
   "https://transfer.it/t/vuSnSm53GZjD": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-10T23:32:37.856613+00:00",
-    "title": "Paris is Burning",
-    "year": "1990"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-02T23:43:18.104920+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/iJWeKQ9XAbwb": {
     "status": "Alive \ud83d\udfe2",
@@ -2778,9 +2787,10 @@
   "https://transfer.it/t/SJUOAR8h0JxI": "Dead \ud83d\udd34",
   "https://transfer.it/t/3bZpBRtAEBoR": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-10T23:32:17.663026+00:00",
+    "checked_at": "2026-12-02T23:43:01.521427+00:00",
     "title": "Charisma",
-    "year": "1999"
+    "year": "1999",
+    "sound": ""
   },
   "https://transfer.it/t/KxXdlidi3Zjb": {
     "status": "Alive \ud83d\udfe2",
@@ -5544,7 +5554,7 @@
   },
   "https://drive.google.com/drive/folders/1WGhDHaSw3buyU0-bp0H8Oac1Nc0sbdQ8": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-25T23:34:06.858186+00:00",
+    "checked_at": "2026-12-02T23:42:47.659432+00:00",
     "title": null,
     "year": null,
     "sound": ""
@@ -6248,5 +6258,19 @@
     "title": "Lucky Luciano",
     "year": "1973",
     "sound": ""
+  },
+  "https://transfer.it/t/dsv374p0QAzY": {
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-02T23:42:51.420886+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
+  },
+  "https://transfer.it/t/iAW6Y7FiiZqI": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-02T23:42:56.523705+00:00",
+    "title": "Miami Vice",
+    "year": "2006",
+    "sound": "DTS-HD MA 5.1"
   }
 }
