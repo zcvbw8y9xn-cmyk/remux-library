@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-12-01T23:34:08.405064+00:00",
+  "scraped_at": "2026-12-02T11:33:23.536059+00:00",
   "query": "remux-multi-query",
-  "total_tweets": 1291,
-  "total_with_file_links": 1233,
+  "total_tweets": 1292,
+  "total_with_file_links": 1234,
   "hits": [
     {
       "tweet_url": "https://x.com/agnialdearian/status/2117280427648110625",
@@ -15082,6 +15082,17 @@
       "text": "The Women (1939, George Cukor)\nBd-remux, 21.99gb. English with English, French and Spanish subtitles.\nhttps://\ntransfer.it/t/MP16Ljwz3bLS",
       "file_links": [
         "https://transfer.it/t/MP16Ljwz3bLS"
+      ],
+      "other_links": [],
+      "raw_tco": {}
+    },
+    {
+      "tweet_url": "https://x.com/amunraaaaaa/status/2128034215631704418",
+      "author": "https://x.com/amunraaaaaa",
+      "timestamp": "2026-12-02T07:51:08.000Z",
+      "text": "Lucky Luciano (1973)\n1080p - Sub Eng\nSmaller size (8gb)\nRemux (30gb)\n\nDir. Francesco Rosi\nhttps://\ntransfer.it/t/OFsHoYUnUTQa",
+      "file_links": [
+        "https://transfer.it/t/OFsHoYUnUTQa"
       ],
       "other_links": [],
       "raw_tco": {}
