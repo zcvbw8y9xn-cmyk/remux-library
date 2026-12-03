@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-12-02T23:42:46.550456+00:00",
+  "scraped_at": "2026-12-03T15:08:02.558457+00:00",
   "query": "remux-multi-query",
-  "total_tweets": 1295,
-  "total_with_file_links": 1236,
+  "total_tweets": 1299,
+  "total_with_file_links": 1240,
   "hits": [
     {
       "tweet_url": "https://x.com/agnialdearian/status/2117280427648110625",
@@ -15122,6 +15122,52 @@
       "raw_tco": {
         "https://t.co/Ifxbd1w0eR": "https://transfer.it/t/iAW6Y7FiiZqI"
       }
+    },
+    {
+      "tweet_url": "https://x.com/bristalbastles/status/2128274142890021107",
+      "author": "https://x.com/bristalbastles",
+      "timestamp": "2026-12-02T23:44:31.000Z",
+      "text": "Miami Vice (2006) Theatrical Cut 1080P REMUX\n\n31.55GB\nAudio: ENG\nSubs: ENG, ARA, BUL, CHI, CRO, CZE, DAN, DUT, FIN, FRE, GER, GRE, HEB, HUN, ICE, ITA, JAP, KOR, NOR, POL, POR, RUM, SLO, SPA, SWE, THA, TUR\n\nhttps://\ntransfer.it/t/iAW6Y7FiiZqI",
+      "file_links": [
+        "https://transfer.it/t/iAW6Y7FiiZqI"
+      ],
+      "other_links": [],
+      "raw_tco": {
+        "https://t.co/Ifxbd1wy4p": "https://transfer.it/t/iAW6Y7FiiZqI"
+      }
+    },
+    {
+      "tweet_url": "https://x.com/amunraaaaaa/status/2128406289550369266",
+      "author": "https://x.com/amunraaaaaa",
+      "timestamp": "2026-12-03T08:29:37.000Z",
+      "text": "If I Should Die Before I Wake (1952)\n1080p - Sub Eng (HC)\nSmaller size (5gb)\nRemux (16gb)\n\nSi muero antes de despertar. Dir. Carlos Hugo Christensen\nhttps://\ntransfer.it/t/qgfsVY9HFZKQ",
+      "file_links": [
+        "https://transfer.it/t/qgfsVY9HFZKQ"
+      ],
+      "other_links": [],
+      "raw_tco": {}
+    },
+    {
+      "tweet_url": "https://x.com/amunraaaaaa/status/2128405033335374129",
+      "author": "https://x.com/amunraaaaaa",
+      "timestamp": "2026-12-03T08:24:38.000Z",
+      "text": "Never Open That Door (1952)\n1080p - Sub Eng\nSmaller size (6gb)\nRemux (20gb)\n\nNo abras nunca esa puerta. Dir. Carlos Hugo Christensen\n\nNote:\nForget to rename the smaller size file. Its h265 encode. Sorry. 😅\nhttps://\ntransfer.it/t/NI47kcsCSbyK",
+      "file_links": [
+        "https://transfer.it/t/NI47kcsCSbyK"
+      ],
+      "other_links": [],
+      "raw_tco": {}
+    },
+    {
+      "tweet_url": "https://x.com/postdiemologian/status/2128287018098778402",
+      "author": "https://x.com/postdiemologian",
+      "timestamp": "2026-12-03T00:35:41.000Z",
+      "text": "Punch-Drunk Love, Paul Thomas Anderson, 2002, 2160p UHD REMUX, 57.09 GiB, en/es (LatAm)/pt/many other subs\nhttps://\ntransfer.it/t/BWH9DawhiRTD",
+      "file_links": [
+        "https://transfer.it/t/BWH9DawhiRTD"
+      ],
+      "other_links": [],
+      "raw_tco": {}
     }
   ],
   "no_file_links": [
