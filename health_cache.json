@@ -3074,9 +3074,10 @@
   },
   "https://transfer.it/t/LbANjY0glDyK": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:10:06.630388+00:00",
+    "checked_at": "2026-12-05T23:33:06.803288+00:00",
     "title": "Elf",
-    "year": "2003"
+    "year": "2003",
+    "sound": "5.1"
   },
   "https://transfer.it/t/oo7jSDpzzbKA": {
     "status": "Alive \ud83d\udfe2",
@@ -3092,33 +3093,38 @@
   },
   "https://transfer.it/t/96fKeSwxwADZ": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:10:21.126534+00:00",
+    "checked_at": "2026-12-05T23:33:11.663266+00:00",
     "title": "Lover Come Back",
-    "year": "1961"
+    "year": "1961",
+    "sound": "FLAC 2.0"
   },
   "https://transfer.it/t/l2lQ2ckwTK4B": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:10:25.968103+00:00",
-    "title": "Tim Burton's The Nightmare Before Christmas",
-    "year": "1993"
+    "checked_at": "2026-12-05T23:33:16.631184+00:00",
+    "title": "The Nightmare Before Christmas",
+    "year": "1993",
+    "sound": "FLAC 2.0"
   },
   "https://transfer.it/t/WJ20WTpwgLLD": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:10:30.794720+00:00",
+    "checked_at": "2026-12-05T23:33:21.565965+00:00",
     "title": "Big Brown Eyes",
-    "year": "1936"
+    "year": "1936",
+    "sound": "FLAC 2.0"
   },
   "https://transfer.it/t/Lem6WKpSjBZb": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:10:35.637416+00:00",
+    "checked_at": "2026-12-05T23:33:26.515967+00:00",
     "title": "Boy",
-    "year": "1969"
+    "year": "1969",
+    "sound": "DTS-HD MA 1.0"
   },
   "https://transfer.it/t/jsG7vag1AaTD": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:10:40.558821+00:00",
+    "checked_at": "2026-12-05T23:33:32.275249+00:00",
     "title": "Pat and Mike",
-    "year": "1952"
+    "year": "1952",
+    "sound": "FLAC 1.0"
   },
   "https://transfer.it/t/krI76ehz3JTS": {
     "status": "Alive \ud83d\udfe2",
@@ -3128,27 +3134,31 @@
   },
   "https://transfer.it/t/Jp0KWX4XiCwa": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:10:50.600117+00:00",
-    "title": "Paul Morrissey's Flesh",
-    "year": "1968"
+    "checked_at": "2026-12-05T23:33:37.409569+00:00",
+    "title": "About Face",
+    "year": "1964",
+    "sound": ""
   },
   "https://transfer.it/t/YkDz0Y8mEBzZ": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:10:55.440591+00:00",
+    "checked_at": "2026-12-05T23:33:42.504235+00:00",
     "title": "School of the Holy Beast",
-    "year": "1974"
+    "year": "1974",
+    "sound": ""
   },
   "https://transfer.it/t/PkawhUtEHZ5C": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:11:00.283276+00:00",
-    "title": "The Shogunate's Harem",
-    "year": "1986"
+    "checked_at": "2026-12-05T23:33:47.442426+00:00",
+    "title": "The Shogunates Harem",
+    "year": "1986",
+    "sound": ""
   },
   "https://transfer.it/t/HEhDtEkVGRxS": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:11:05.129218+00:00",
+    "checked_at": "2026-12-05T23:33:52.381664+00:00",
     "title": "Female Vampire",
-    "year": "1973"
+    "year": "1973",
+    "sound": "AAC 2.0"
   },
   "https://transfer.it/t/tc60yB8hDbyR": {
     "status": "Alive \ud83d\udfe2",
