@@ -3162,9 +3162,10 @@
   },
   "https://transfer.it/t/tc60yB8hDbyR": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:11:09.953251+00:00",
+    "checked_at": "2026-12-06T23:37:28.562657+00:00",
     "title": "Coraline",
-    "year": "2009"
+    "year": "2009",
+    "sound": ""
   },
   "https://transfer.it/t/pUKpId8FjZBJ": {
     "status": "Alive \ud83d\udfe2",
@@ -3174,57 +3175,66 @@
   },
   "https://transfer.it/t/fJdX2thFQRyD": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:11:19.628260+00:00",
+    "checked_at": "2026-12-06T23:37:33.824158+00:00",
     "title": "Bellissima",
-    "year": "1951"
+    "year": "1951",
+    "sound": "DTS-HD MA 2.0"
   },
   "https://transfer.it/t/h3Q1Ga5zkBzD": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:11:24.468403+00:00",
+    "checked_at": "2026-12-06T23:37:38.922286+00:00",
     "title": "Murder in Blue Light",
-    "year": "1991"
+    "year": "1991",
+    "sound": "FLAC 2.0"
   },
   "https://transfer.it/t/wtLnLGx1zbiY": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:11:29.312999+00:00",
+    "checked_at": "2026-12-06T23:37:44.080807+00:00",
     "title": "Sergeant York",
-    "year": "1941"
+    "year": "1941",
+    "sound": ""
   },
   "https://transfer.it/t/FyT5AVlnSRwY": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:11:34.186272+00:00",
-    "title": "Mad Love",
-    "year": "1985"
+    "checked_at": "2026-12-06T23:37:49.343452+00:00",
+    "title": "L amour braque",
+    "year": "1985",
+    "sound": "FLAC 1.0"
   },
   "https://transfer.it/t/2beB5ckFCRrD": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:11:39.042437+00:00",
+    "checked_at": "2026-12-06T23:37:54.605067+00:00",
     "title": "Conversation Piece",
-    "year": "1974"
+    "year": "1974",
+    "sound": "Flac 2.0"
   },
   "https://transfer.it/t/qJAIvjoDUb6S": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:11:43.876699+00:00",
+    "checked_at": "2026-12-06T23:37:59.657673+00:00",
     "title": "Let's Make Love",
-    "year": "1960"
+    "year": "1960",
+    "sound": "DTS-HD MA 5.1"
   },
   "https://transfer.it/t/4n96kVlzELLR": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:11:48.715148+00:00",
+    "checked_at": "2026-12-06T23:38:04.782771+00:00",
     "title": "Malam Satu Suro",
-    "year": "1988"
+    "year": "1988",
+    "sound": "DTS-HD"
   },
   "https://transfer.it/t/eSThddlxlDhZ": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:11:53.553997+00:00",
-    "title": "Ratu Buaya Putih",
-    "year": "1988"
+    "checked_at": "2026-12-06T23:38:09.880664+00:00",
+    "title": "Ratu buaya putih AKA The White Alligator",
+    "year": "1988",
+    "sound": "DTS-HD"
   },
   "https://transfer.it/t/90PYdJkBRbKD": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:11:58.395859+00:00",
-    "title": "Malam Jumat Kliwon",
-    "year": "1986"
+    "checked_at": "2026-12-06T23:38:14.953677+00:00",
+    "title": "Malam Jumat Kliwon AKA Kliwon Friday Night",
+    "year": "1986",
+    "sound": "DTS-HD"
   },
   "https://transfer.it/t/TMUp77oDXbjR": {
     "status": "Alive \ud83d\udfe2",
@@ -5773,7 +5783,7 @@
   },
   "https://accounts.google.com/v3/signin/identifier?continue=https://drive.google.com/drive/folders/1w_KOkgwQuBcMqwFvm5zyErJ2FNax7l7b?usp%3Ddrive_link&followup=https://drive.google.com/drive/folders/1w_KOkgwQuBcMqwFvm5zyErJ2FNax7l7b?usp%3Ddrive_link&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S688758084:1795303919958599": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-29T12:02:27.211915+00:00",
+    "checked_at": "2026-12-06T23:35:53.579442+00:00",
     "title": null,
     "year": null,
     "sound": ""
@@ -6351,5 +6361,131 @@
     "title": null,
     "year": null,
     "sound": ""
+  },
+  "https://transfer.it/t/LGitnwQi2Z5S": {
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-06T23:35:58.024311+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
+  },
+  "https://transfer.it/t/4UYhTuBVRRxD": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-06T23:36:03.627263+00:00",
+    "title": "Stray Dogs",
+    "year": "2013",
+    "sound": ""
+  },
+  "https://transfer.it/t/3brgO5gFAKZY": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-06T23:36:08.795363+00:00",
+    "title": "The Umbrellas of Cherbourg",
+    "year": "1964",
+    "sound": ""
+  },
+  "https://transfer.it/t/34z9bI8HwAqI": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-06T23:36:16.223840+00:00",
+    "title": "Biruma no tategoto AKA The Burmese Harp",
+    "year": "1956",
+    "sound": "FLAC 1.0"
+  },
+  "https://transfer.it/t/oXzNwgRkmRhS": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-06T23:36:21.742048+00:00",
+    "title": "Ryuichi Sakamoto Coda",
+    "year": "2017",
+    "sound": "DTS-HD MA 5.1"
+  },
+  "https://transfer.it/t/Gj77vi4xTDAa": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-06T23:36:27.208574+00:00",
+    "title": "School in the Crosshairs",
+    "year": "1981",
+    "sound": "FLAC 5.1"
+  },
+  "https://transfer.it/t/hiFeAz8xFI6D": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-06T23:36:32.620349+00:00",
+    "title": "Public Enemies",
+    "year": "2009",
+    "sound": ""
+  },
+  "https://transfer.it/t/1FFopRlm3LyI": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-06T23:36:38.151234+00:00",
+    "title": "Happy Hour",
+    "year": "2015",
+    "sound": ""
+  },
+  "https://transfer.it/t/JK0DkJxAxAwa": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-06T23:36:43.705703+00:00",
+    "title": "Sans Soleil",
+    "year": "1983",
+    "sound": "FLAC 1.0"
+  },
+  "https://transfer.it/t/k5tu5q9XEIIC": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-06T23:36:48.945090+00:00",
+    "title": "Ali",
+    "year": "2001",
+    "sound": ""
+  },
+  "https://drive.google.com/drive/folders/1b28mzFP8BblpDLQ2Kjh_H0RqBR37U4DL?usp=sharing": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-06T23:36:48.946347+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
+  },
+  "https://transfer.it/t/jhs029QCzTQY": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-06T23:36:54.091591+00:00",
+    "title": "Fata Morgana",
+    "year": "1971",
+    "sound": ""
+  },
+  "https://transfer.it/t/EZzSrR8jAJQD": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-06T23:36:59.245608+00:00",
+    "title": "Twenty-Four Eyes",
+    "year": "1954",
+    "sound": "FLAC 2.0"
+  },
+  "https://transfer.it/t/6AsrfbgHDTSK": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-06T23:37:04.344924+00:00",
+    "title": "The Big Lebowski",
+    "year": "1998",
+    "sound": "DTS-HD MA 5.1"
+  },
+  "https://transfer.it/t/uGEM6bwRAb6B": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-06T23:37:09.597598+00:00",
+    "title": "La Femme Nikita",
+    "year": "1990",
+    "sound": "TrueHD 5.1"
+  },
+  "https://transfer.it/t/AwfQ5sgHTLSQ": {
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-06T23:37:13.099845+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
+  },
+  "https://transfer.it/t/OBfcwA9yHJ5D": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-06T23:37:18.217896+00:00",
+    "title": "Choose Me",
+    "year": "1984",
+    "sound": ""
+  },
+  "https://transfer.it/t/ukbXidMG2ZKB": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-06T23:37:23.430882+00:00",
+    "title": "Blood and Black Lace",
+    "year": "1964",
+    "sound": "FLAC 1.0"
   }
 }
