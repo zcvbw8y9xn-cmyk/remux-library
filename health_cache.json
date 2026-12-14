@@ -3913,34 +3913,39 @@
     "sound": "FLAC 2.0"
   },
   "https://transfer.it/t/Oo4cxE8lwBjQ": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:20:00.419595+00:00",
-    "title": "Broadway Danny Rose",
-    "year": "1984"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-14T02:30:15.434334+00:00",
+    "title": "Interstellar",
+    "year": "2014",
+    "sound": "DTS-HD MA 5.1"
   },
   "https://transfer.it/t/FAcXsZlFVb5Q": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:20:05.261526+00:00",
+    "checked_at": "2026-12-14T02:30:20.446766+00:00",
     "title": "Hannah and Her Sisters",
-    "year": "1986"
+    "year": "1986",
+    "sound": "DTS-HD MA 1.0"
   },
   "https://transfer.it/t/wJ4X6WpxCLoT": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:20:10.101317+00:00",
-    "title": "Sleeper",
-    "year": "1973"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-14T02:46:49.851905+00:00",
+    "title": "Interstellar",
+    "year": "2014",
+    "sound": "DTS-HD MA 5.1"
   },
   "https://transfer.it/t/AMbfc6xDiB7Y": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:20:14.942911+00:00",
-    "title": "SLC Punk",
-    "year": "1998"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-14T02:46:49.862982+00:00",
+    "title": "Interstellar",
+    "year": "2014",
+    "sound": "DTS-HD MA 5.1"
   },
   "https://transfer.it/t/j97B5RpjBBpL": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:20:19.784589+00:00",
-    "title": "Bio-Dome",
-    "year": "1996"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-14T02:46:49.961094+00:00",
+    "title": "Interstellar",
+    "year": "2014",
+    "sound": "DTS-HD MA 5.1"
   },
   "https://transfer.it/t/kXejNV8BTDba": {
     "status": "Alive \ud83d\udfe2",
@@ -3949,16 +3954,18 @@
     "year": "1966"
   },
   "https://transfer.it/t/dMG2ryphnb7K": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:20:29.469048+00:00",
-    "title": "Sheila Levine Is Dead and Living in New York",
-    "year": "1975"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-14T02:46:49.970162+00:00",
+    "title": "Interstellar",
+    "year": "2014",
+    "sound": "DTS-HD MA 5.1"
   },
   "https://transfer.it/t/zaHF3fgRSb7J": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:20:34.320389+00:00",
-    "title": "Alice In Wonderland",
-    "year": "1933"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-14T02:46:49.978838+00:00",
+    "title": "Interstellar",
+    "year": "2014",
+    "sound": "DTS-HD MA 5.1"
   },
   "https://transfer.it/t/S6rmLP5jRTDQ": {
     "status": "Alive \ud83d\udfe2",
@@ -3967,22 +3974,25 @@
     "year": "1990"
   },
   "https://transfer.it/t/jIdRwRpXyR6D": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:20:44.087539+00:00",
-    "title": "Blue Money",
-    "year": "1971"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-14T02:46:49.992928+00:00",
+    "title": "Interstellar",
+    "year": "2014",
+    "sound": "DTS-HD MA 5.1"
   },
   "https://transfer.it/t/jzfLYn4FCLjb": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:20:48.913783+00:00",
-    "title": "China & Silk",
-    "year": "1984"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-14T02:46:50.002709+00:00",
+    "title": "Interstellar",
+    "year": "2014",
+    "sound": "DTS-HD MA 5.1"
   },
   "https://transfer.it/t/qgxsmU83TJxC": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:20:53.752988+00:00",
-    "title": "The Black Tulip",
-    "year": "1964"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-14T02:46:50.008837+00:00",
+    "title": "Interstellar",
+    "year": "2014",
+    "sound": "DTS-HD MA 5.1"
   },
   "https://transfer.it/t/cxDnvehRxLhR": {
     "status": "Alive \ud83d\udfe2",
@@ -5865,10 +5875,10 @@
   },
   "https://accounts.google.com/v3/signin/identifier?continue=https://drive.google.com/drive/folders/1w_KOkgwQuBcMqwFvm5zyErJ2FNax7l7b?usp%3Ddrive_link&followup=https://drive.google.com/drive/folders/1w_KOkgwQuBcMqwFvm5zyErJ2FNax7l7b?usp%3Ddrive_link&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S688758084:1795303919958599": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-12-06T23:35:53.579442+00:00",
-    "title": null,
-    "year": null,
-    "sound": ""
+    "checked_at": "2026-12-14T02:30:11.225607+00:00",
+    "title": "Interstellar",
+    "year": "2014",
+    "sound": "DTS-HD MA 5.1"
   },
   "https://transfer.it/t/S2CrxBRkFbKK": {
     "status": "Alive \ud83d\udfe2",
