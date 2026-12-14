@@ -4008,21 +4008,24 @@
   },
   "https://transfer.it/t/BXNSfuxnyLDK": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:21:08.326282+00:00",
+    "checked_at": "2026-12-14T11:49:06.568099+00:00",
     "title": "Full Frontal",
-    "year": "2002"
+    "year": "2002",
+    "sound": "FLAC 2.0"
   },
   "https://transfer.it/t/bjUO8c0nwZKA": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:21:13.168960+00:00",
-    "title": "Avanti!",
-    "year": "1972"
+    "checked_at": "2026-12-14T11:49:11.486422+00:00",
+    "title": "Avanti",
+    "year": "1972",
+    "sound": "DTS-HD MA 5.1"
   },
   "https://transfer.it/t/s59E6pxHVZQb": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:21:18.007359+00:00",
-    "title": "The Buster Keaton Collection",
-    "year": "1939"
+    "checked_at": "2026-12-14T11:49:16.372879+00:00",
+    "title": "General Nuisance",
+    "year": "1941",
+    "sound": "DTS-HD MA 5.1"
   },
   "https://transfer.it/t/IlydGL5DTRDY": {
     "status": "Alive \ud83d\udfe2",
@@ -4032,9 +4035,10 @@
   },
   "https://transfer.it/t/jJkgPnhRkJYR": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:21:27.668419+00:00",
+    "checked_at": "2026-12-14T11:49:21.410694+00:00",
     "title": "The Scribe",
-    "year": "1966"
+    "year": "1966",
+    "sound": "DTS-HD MA 5.1"
   },
   "https://transfer.it/t/321KCW51TBCR": {
     "status": "Dead \ud83d\udd34",
@@ -4042,21 +4046,24 @@
   },
   "https://transfer.it/t/5IhxPBslRBJC": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:21:37.336000+00:00",
-    "title": "Over The Garden Wall",
-    "year": "2014"
+    "checked_at": "2026-12-14T11:49:26.454921+00:00",
+    "title": "Interstellar",
+    "year": "2014",
+    "sound": "DTS-HD MA 5.1"
   },
   "https://transfer.it/t/HReV6nhVxJ6Q": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:21:42.175784+00:00",
-    "title": "Buster Keaton: The Shorts Collection Pt.2",
-    "year": "1920"
+    "checked_at": "2026-12-14T11:49:31.423718+00:00",
+    "title": "Interstellar",
+    "year": "2014",
+    "sound": "DTS-HD MA 5.1"
   },
   "https://transfer.it/t/kKSPeygxhTzK": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:21:47.012213+00:00",
-    "title": "Buster Keaton: The Shorts Collection Pt.1",
-    "year": "1917"
+    "checked_at": "2026-12-14T11:49:36.391413+00:00",
+    "title": "Back Stage",
+    "year": "1919",
+    "sound": "DTS-HD MA 5.1"
   },
   "https://transfer.it/t/ee2wKbh1BLpB": {
     "status": "Alive \ud83d\udfe2",
@@ -4066,9 +4073,10 @@
   },
   "https://transfer.it/t/yQj9wVglgbzB": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:21:56.705600+00:00",
+    "checked_at": "2026-12-14T11:49:41.489575+00:00",
     "title": "Canadian Bacon",
-    "year": "1995"
+    "year": "1995",
+    "sound": "LPCM 2.0"
   },
   "https://transfer.it/t/8hnPXK4DlRbK": {
     "status": "Alive \ud83d\udfe2",
@@ -4078,15 +4086,17 @@
   },
   "https://transfer.it/t/FkAEbmonRZrJ": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:22:06.547590+00:00",
+    "checked_at": "2026-12-14T11:49:46.456965+00:00",
     "title": "Bedazzled",
-    "year": "1967"
+    "year": "1967",
+    "sound": "FLAC 2.0"
   },
   "https://transfer.it/t/Leh2fv5BiTDJ": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:22:11.453248+00:00",
-    "title": "Sylvia Kristel is 'Mata Hari'",
-    "year": "1985"
+    "checked_at": "2026-12-14T11:49:51.450887+00:00",
+    "title": "Mata Hari",
+    "year": "1985",
+    "sound": "DD 2.0"
   },
   "https://transfer.it/t/XFZzfJ1F0Bqb": {
     "status": "Alive \ud83d\udfe2",
