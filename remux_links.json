@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-12-14T23:34:24.997604+00:00",
+  "scraped_at": "2026-12-15T17:40:19.659662+00:00",
   "query": "remux-multi-query",
-  "total_tweets": 1395,
-  "total_with_file_links": 1319,
+  "total_tweets": 1398,
+  "total_with_file_links": 1321,
   "hits": [
     {
       "tweet_url": "https://x.com/agnialdearian/status/2117280427648110625",
@@ -16134,6 +16134,36 @@
       ],
       "other_links": [],
       "raw_tco": {}
+    },
+    {
+      "tweet_url": "https://x.com/vilibazmiooo/status/2132789534198788130",
+      "author": "https://x.com/vilibazmiooo",
+      "timestamp": "2026-12-15T10:47:04.000Z",
+      "text": "Pedicab Driver (1989)\ndir. Sammo Hung Kam-Bo\n\nhttps://\ntransfer.it/t/aOLuOEt0FaYJ\n1080i BluRay REMUX eng subs (22GB)",
+      "file_links": [
+        "https://transfer.it/t/aOLuOEt0FaYJ"
+      ],
+      "other_links": [
+        "https://t.co/fOcPu4cwMQ"
+      ],
+      "raw_tco": {
+        "https://t.co/fOcPu4cwMQ": "https://t.co/fOcPu4cwMQ"
+      }
+    },
+    {
+      "tweet_url": "https://x.com/thecollector_26/status/2132755041370939489",
+      "author": "https://x.com/thecollector_26",
+      "timestamp": "2026-12-15T08:30:01.000Z",
+      "text": "Martyrs (2008)\n\nDirected by: Pascal Laugier\n\n1h 39min • 67.62 GB • 2160p Blu-Ray REMUX • 92.2 Mb/s\n\n֍ French DTS-HD MA 5.1\n֍ Commentary by Nia Edwards-Behi\n֍ Commentary by film historian Dr. Lindsay Hallam\n֍ Subs: 🇬🇧🇪🇸🇮🇹🇩🇪🇲🇽🇫🇮🇧🇷🇩🇰🇳🇴\n\n\nhttps://\ntransfer.it/t/fImlrap1hCiL",
+      "file_links": [
+        "https://transfer.it/t/fImlrap1hCiL"
+      ],
+      "other_links": [
+        "https://t.co/TwjXBIC7EX"
+      ],
+      "raw_tco": {
+        "https://t.co/TwjXBIC7EX": "https://t.co/TwjXBIC7EX"
+      }
     }
   ],
   "no_file_links": [
@@ -17144,6 +17174,20 @@
         "https://bit.ly/HBODec26"
       ],
       "raw_tco": {}
+    },
+    {
+      "tweet_url": "https://x.com/kirigoeapp/status/2132777691778887741",
+      "author": "https://x.com/kirigoeapp",
+      "timestamp": "2026-12-15T10:00:01.000Z",
+      "text": "Remux Doctor is out 🎉\n\nIt reads your 4K Blu-ray remuxes, explains what's inside in plain English (Dolby Vision, HDR, Atmos, subtitles), checks each file against your target and fixes the differences without re-encoding the picture.\n\n\nhttps://\napps.apple.com/app/id68250958\n59\n…",
+      "file_links": [],
+      "other_links": [
+        "https://t.co/L3eYEaEqcv",
+        "https://apps.apple.com/app/id68250958"
+      ],
+      "raw_tco": {
+        "https://t.co/L3eYEaEqcv": "https://t.co/L3eYEaEqcv"
+      }
     }
   ]
 }
