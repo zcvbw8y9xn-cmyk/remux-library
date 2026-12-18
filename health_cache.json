@@ -4568,7 +4568,10 @@
   },
   "https://drive.google.com/drive/folders/1mYUvMiGBlpIJ8Qy2YYNwz8TJY-lmUwP8?usp=sharing": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:27:29.996599+00:00"
+    "checked_at": "2026-12-18T00:26:38.990993+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/BoGZrvhRhRbJ": {
     "status": "Alive \ud83d\udfe2",
@@ -4611,58 +4614,67 @@
     "year": "1972"
   },
   "https://transfer.it/t/MC9dIIljWJJD": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:28:07.193259+00:00",
-    "title": "The Appointment",
-    "year": "1982"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-18T00:26:39.017085+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/flnRL2wV2ZqK": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:28:12.040088+00:00",
-    "title": "Bull Durham",
-    "year": "1988"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-18T00:26:39.046371+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/VDDkarhHWDoD": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:28:16.882288+00:00",
-    "title": "Columbia Pictures Pre-Code Collection",
-    "year": "1931"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-18T00:26:39.051527+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/Gk12hRp1xDRa": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:28:21.722704+00:00",
-    "title": "Ballgame",
-    "year": "1980"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-18T00:26:39.056284+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/F80X2ihhXLiK": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:28:26.563978+00:00",
-    "title": "Charley One Eye",
-    "year": "1973"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-18T00:26:39.063311+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/T77m0rhhgRib": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:28:31.389444+00:00",
-    "title": "Ghost World",
-    "year": "2001"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-18T00:26:39.069271+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/zvHnFm511BRB": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:28:36.229417+00:00",
-    "title": "Macao",
-    "year": "1952"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-18T00:26:39.074212+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/bTJoEcpVXTaB": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:28:41.062225+00:00",
-    "title": "The Glamour Collection",
-    "year": "1931"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-18T00:26:39.079235+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/OrlKgzoDlDBb": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:28:45.904196+00:00",
-    "title": "Lovers Are Wet",
-    "year": "1973"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-18T00:26:39.083611+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/8WHYyGxFBTCB": {
     "status": "Alive \ud83d\udfe2",
