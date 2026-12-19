@@ -4677,16 +4677,18 @@
     "sound": ""
   },
   "https://transfer.it/t/8WHYyGxFBTCB": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:28:50.743483+00:00",
-    "title": "Bram Stoker's Dracula",
-    "year": "1992"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-19T16:11:48.451233+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/9re3EioxWJja": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:28:55.589813+00:00",
-    "title": "Das Millionenspiel",
-    "year": "1971"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-19T16:11:49.059808+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://drive.google.com/drive/u/6/fold": {
     "status": "Alive \ud83d\udfe2",
@@ -4694,9 +4696,10 @@
   },
   "https://drive.google.com/file/d/1DLI4Tr7zw-4MFCCxkzahG21CCyiIOpox/view": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:28:55.591107+00:00",
-    "title": "Panjaa",
-    "year": "2011"
+    "checked_at": "2026-12-19T16:11:49.060206+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/aenlcZkHQTIQ": {
     "status": "Dead \ud83d\udd34",
@@ -4711,50 +4714,57 @@
     "checked_at": "2026-11-14T00:26:13.522695+00:00"
   },
   "https://transfer.it/t/hvUcf2wXmRrY": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:29:14.932411+00:00",
-    "title": "The Stranger",
-    "year": "1967"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-19T16:11:49.204805+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/aLdVam5DXZaB": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:29:19.755863+00:00",
-    "title": "Let's Make The Teacher Have A Miscarriage Club",
-    "year": "2012"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-19T16:11:49.499969+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/e0KN561zGBRA": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:29:24.595935+00:00",
-    "title": "Todd Solondz",
-    "year": "1989"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-19T16:11:49.721950+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/yMYHzNsDDRLa": {
     "status": "Dead \ud83d\udd34",
     "checked_at": "2026-11-13T11:55:33.911469+00:00"
   },
   "https://transfer.it/t/IH6teDhVGbzR": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:29:34.273469+00:00",
-    "title": "Crazy Nights",
-    "year": "1978"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-19T16:11:50.123124+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/G9cDTbwThZZD": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:29:39.091587+00:00",
-    "title": "Waiting Women",
-    "year": "1952"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-19T16:11:50.290452+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/FJupTO4zETZS": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:29:43.912500+00:00",
-    "title": "The Devil's Eye",
-    "year": "1960"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-19T16:11:50.716010+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/xrd2bfpxiRKb": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:29:48.752327+00:00",
-    "title": "The Virgin Spring",
-    "year": "1960"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-19T16:11:51.504366+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/wkbLr8oDgRTZ": {
     "status": "Dead \ud83d\udd34",
@@ -7296,6 +7306,146 @@
   "https://transfer.it/t/hsnRqfgjmQQD": {
     "status": "Dead \ud83d\udd34",
     "checked_at": "2026-12-17T03:55:47.706873+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
+  },
+  "https://transfer.it/t/ClpNeyhC3YbL": {
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-19T15:04:16.048292+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
+  },
+  "https://transfer.it/t/BmUfXLhlEC7R": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-19T15:04:21.716310+00:00",
+    "title": "Black Coal Thin Ice",
+    "year": "2014",
+    "sound": "DTS-HD MA 5.1"
+  },
+  "https://transfer.it/t/jKD7WDAjwKpJ": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-19T15:04:26.939297+00:00",
+    "title": "The Annihilation of Fish",
+    "year": "1999",
+    "sound": "DTS-HD MA"
+  },
+  "https://transfer.it/t/kIZSVds0GbhY": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-19T15:04:32.010663+00:00",
+    "title": "Get Your Man",
+    "year": "1927",
+    "sound": ""
+  },
+  "https://transfer.it/t/k3xUsck1SJ4b": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-19T15:04:37.040096+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
+  },
+  "https://transfer.it/t/C5FRwI1GBCrZ": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-19T15:20:46.599419+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
+  },
+  "https://transfer.it/t/xRvGJI8DXRTZ": {
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-19T15:36:24.427807+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
+  },
+  "https://transfer.it/t/fO3JVdUzFDyK": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-19T15:52:42.779887+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
+  },
+  "https://transfer.it/t/KnVVVBcjgJpb": {
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-19T16:04:53.488909+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
+  },
+  "https://transfer.it/t/wP8rANlFwbyS": {
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-19T16:04:54.104609+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
+  },
+  "https://transfer.it/t/rgPIpctBjbKA": {
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-19T16:04:54.249761+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
+  },
+  "https://transfer.it/t/CEdGgA0W1S5D": {
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-19T16:04:55.154707+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
+  },
+  "https://transfer.it/t/OdVtYc8EFAwA": {
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-19T16:04:55.272682+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
+  },
+  "https://transfer.it/t/nWgdYccjgC7C": {
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-19T16:04:55.737281+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
+  },
+  "https://transfer.it/t/iMPIZdkBUbpQ": {
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-19T16:04:55.876828+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
+  },
+  "https://transfer.it/t/EYxlifghRLwQ": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-19T16:05:01.273392+00:00",
+    "title": "Kramer vs Kramer",
+    "year": "1979",
+    "sound": "TrueHD 5.1"
+  },
+  "https://transfer.it/t/yQRLEVlzxRZC": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-19T16:05:06.424390+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
+  },
+  "https://transfer.it/t/P3AilQETDYxb": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-19T16:05:11.587366+00:00",
+    "title": "Simone Barbes or Virtue",
+    "year": "1980",
+    "sound": "FLAC 1.0"
+  },
+  "https://transfer.it/t/kDHjrXwnnJ7D": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-19T16:11:47.354270+00:00",
+    "title": "Its a Wonderful Life",
+    "year": "1946",
+    "sound": ""
+  },
+  "https://transfer.it/t/9hcP3Dhh2R4a": {
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-19T16:11:48.163025+00:00",
     "title": null,
     "year": null,
     "sound": ""
