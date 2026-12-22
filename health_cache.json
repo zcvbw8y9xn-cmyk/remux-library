@@ -52,9 +52,10 @@
   },
   "https://transfer.it/t/uFL1UvRRAZAD": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:41:09.349963+00:00",
+    "checked_at": "2026-12-22T00:55:02.194514+00:00",
     "title": "The Banshees of Inisherin",
-    "year": "2022"
+    "year": "2022",
+    "sound": "DTS-HD MA"
   },
   "https://transfer.it/t/Af5UyclWCLwJ": {
     "status": "Dead \ud83d\udd34",
@@ -1001,9 +1002,10 @@
   },
   "https://transfer.it/t/uEVrHe5HmDZY": {
     "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:41:14.187783+00:00",
+    "checked_at": "2026-12-22T00:56:48.678038+00:00",
     "title": "Ford v Ferrari",
-    "year": "2019"
+    "year": "2019",
+    "sound": "TrueHD Atmos 7.1"
   },
   "https://transfer.it/t/MrLOOGp3lJ6Y": {
     "status": "Alive \ud83d\udfe2",
@@ -2151,10 +2153,11 @@
     "sound": ""
   },
   "https://transfer.it/t/u8xXkFhnRL6Z": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:41:19.022787+00:00",
-    "title": "I'm Going Home",
-    "year": "2001"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-22T00:56:52.654146+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/gjM1rF8hwJDT": {
     "status": "Alive \ud83d\udfe2",
@@ -4491,10 +4494,11 @@
     "sound": ""
   },
   "https://transfer.it/t/VZvlpcxDBRSL": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:41:04.524775+00:00",
-    "title": "Stewardesses Report",
-    "year": "1971"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-22T00:54:57.156035+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/dnBQ5c0nABAC": {
     "status": "Dead \ud83d\udd34",
@@ -4504,28 +4508,32 @@
     "sound": ""
   },
   "https://transfer.it/t/XWmbeawxwRwI": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:40:59.687624+00:00",
-    "title": "At War with the Army",
-    "year": "1950"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-22T00:54:53.625892+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/zLTXv6wn2Z7b": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:40:54.846111+00:00",
-    "title": "100 Rifles",
-    "year": "1969"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-22T00:54:50.333030+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/C2K9oQ83DRhT": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:40:50.026307+00:00",
-    "title": "Six Swedish Girls in a Boarding School",
-    "year": "1979"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-22T00:54:47.035289+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/rcP3cc11HZTT": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:40:45.188223+00:00",
-    "title": "Secrets of a French Maid",
-    "year": "1980"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-22T00:54:43.739005+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/mQImcQl11RCT": {
     "status": "Dead \ud83d\udd34",
@@ -4535,10 +4543,11 @@
     "sound": ""
   },
   "https://transfer.it/t/bsIZ9dsBgJRT": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:40:40.348631+00:00",
-    "title": "Mumford",
-    "year": "1999"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-22T00:54:40.441516+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/yMsSKxhnATqD": {
     "status": "Dead \ud83d\udd34",
@@ -4575,10 +4584,11 @@
     "sound": ""
   },
   "https://transfer.it/t/BoGZrvhRhRbJ": {
-    "status": "Alive \ud83d\udfe2",
-    "checked_at": "2026-11-11T02:40:35.512212+00:00",
-    "title": "Thieves Like Us",
-    "year": "1974"
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-22T00:54:37.139557+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
   },
   "https://transfer.it/t/WyuFLqwxST7K": {
     "status": "Dead \ud83d\udd34",
@@ -7690,5 +7700,40 @@
     "title": "The Matrix",
     "year": "1999",
     "sound": "TrueHD Atmos 7.1"
+  },
+  "https://transfer.it/t/jbkH5U9lkBxa": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-22T00:54:14.480769+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
+  },
+  "https://transfer.it/t/9CwvHYcBHLxR": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-22T00:54:19.465971+00:00",
+    "title": "The Muppet Christmas Carol",
+    "year": "1992",
+    "sound": "DTS-HD MA 5.1"
+  },
+  "https://gofile.io/d/2WRkLJ": {
+    "status": "Dead \ud83d\udd34",
+    "checked_at": "2026-12-22T00:54:23.836994+00:00",
+    "title": null,
+    "year": null,
+    "sound": ""
+  },
+  "https://transfer.it/t/1tv3q1hkSLrT": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-22T00:54:28.777124+00:00",
+    "title": "The Day of Despair",
+    "year": "1992",
+    "sound": ""
+  },
+  "https://transfer.it/t/CAsBixxmWBTA": {
+    "status": "Alive \ud83d\udfe2",
+    "checked_at": "2026-12-22T00:54:33.839369+00:00",
+    "title": "Circle of Danger",
+    "year": "1951",
+    "sound": ""
   }
 }
