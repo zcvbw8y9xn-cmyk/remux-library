@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-12-22T00:54:07.424472+00:00",
+  "scraped_at": "2026-12-22T12:10:43.863046+00:00",
   "query": "remux-multi-query",
-  "total_tweets": 1467,
-  "total_with_file_links": 1376,
+  "total_tweets": 1471,
+  "total_with_file_links": 1379,
   "hits": [
     {
       "tweet_url": "https://x.com/agnialdearian/status/2117280427648110625",
@@ -16838,6 +16838,41 @@
       "raw_tco": {
         "https://t.co/H1NolXSfOo": "https://transfer.it/t/CAsBixxmWBTA"
       }
+    },
+    {
+      "tweet_url": "https://x.com/schoppheineken/status/2135218740484530255",
+      "author": "https://x.com/schoppheineken",
+      "timestamp": "2026-12-22T03:39:52.000Z",
+      "text": "The Moon Has Risen (1955)\nDirector: Kinuyo Tanaka\n1080p BLURAY REMUX AVC FLAC 2.0 (19.7GB)\nSubs: 🇺🇸/🇫🇷\n\nhttps://\ntransfer.it/t/CHWJSwh2kRrI",
+      "file_links": [
+        "https://transfer.it/t/CHWJSwh2kRrI"
+      ],
+      "other_links": [],
+      "raw_tco": {
+        "https://t.co/0OQI3T2HGu": "https://transfer.it/t/CHWJSwh2kRrI"
+      }
+    },
+    {
+      "tweet_url": "https://x.com/rippersdelight/status/2135180449190474215",
+      "author": "https://x.com/rippersdelight",
+      "timestamp": "2026-12-22T01:07:43.000Z",
+      "text": "El Topo (1970)\n\n4K UHD Remux (58.86GB)\n\nAudio: EN, ES\nSubtitles: EN\n\n&\n\n1080p Remux (31.47GB)\n\nAudio: EN, ES\nSubtitles: EN, RU\nhttps://\ntransfer.it/t/Jwm1VF9SQDjY",
+      "file_links": [
+        "https://transfer.it/t/Jwm1VF9SQDjY"
+      ],
+      "other_links": [],
+      "raw_tco": {}
+    },
+    {
+      "tweet_url": "https://x.com/postdiemologian/status/2135170315315491019",
+      "author": "https://x.com/postdiemologian",
+      "timestamp": "2026-12-22T00:27:27.000Z",
+      "text": "The Fabelmans, Steven Spielberg, 2022, 2160p UHD REMUX, 70.33 GB, en/es/fr subs\nhttps://\ntransfer.it/t/xU80aMVhxAiA",
+      "file_links": [
+        "https://transfer.it/t/xU80aMVhxAiA"
+      ],
+      "other_links": [],
+      "raw_tco": {}
     }
   ],
   "no_file_links": [
@@ -18056,6 +18091,19 @@
       ],
       "raw_tco": {
         "https://t.co/QKIwktUD9F": "https://pan.quark.cn/s/864cf4a54fb2"
+      }
+    },
+    {
+      "tweet_url": "https://x.com/kirigoeapp/status/2135314421975076928",
+      "author": "https://x.com/kirigoeapp",
+      "timestamp": "2026-12-22T10:00:05.000Z",
+      "text": "Remux Doctor fits into macOS: Quick Look shows a file's summary, Shortcuts actions (usable as Finder Quick Actions) check and fix files, and watched folders handle new files as they arrive 🍎",
+      "file_links": [],
+      "other_links": [
+        "https://kirigoe.uk/remux-doctor/"
+      ],
+      "raw_tco": {
+        "https://t.co/SLv3OnxBCV": "https://kirigoe.uk/remux-doctor/"
       }
     }
   ]
